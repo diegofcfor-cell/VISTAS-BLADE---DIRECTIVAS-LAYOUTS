@@ -12,9 +12,6 @@ Route::get('/productos', function () {
         ['nombre' => 'Te verde', 'precio' => 1800, 'stock' => 8],
         ['nombre' => 'Miel pura', 'precio' => 3200, 'stock' => 0],
 
-        // ✅ NUEVO PRODUCT
-        ['nombre' => 'Café premium', 'precio' => 3500, 'stock' => 5],
-
     ];
 
     return view('productos', ['productos' => $productos]);
