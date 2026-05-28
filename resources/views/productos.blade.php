@@ -23,7 +23,8 @@
             @endif
         </div>
     @empty
-        <p>🚫 Actualmente no hay productos disponibles</p>
+        <p>🚫 Actualmente  no hay productos disponibles</p>
+         <p>¡Vuelve pronto para ver nuestras novedades!</p>
     @endforelse
 
 @endsection
