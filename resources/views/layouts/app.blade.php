@@ -55,7 +55,7 @@
 
 <body>
     <header>
-        <h1>Mi Empresa DFC</h1>
+        <h1>Tienda Natural DFC</h1>
 
         <nav>
             <a href="/">Inicio</a>
