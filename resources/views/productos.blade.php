@@ -19,7 +19,7 @@
             @endif
             
             @if($producto['precio'] > 3000)
-                <p style="color:blue">⭐ Producto destacado</p>
+                <p style="color:blue">⭐ Producto destacado!</p>
             @endif
         </div>
     @empty
